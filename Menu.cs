@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Taller26Ejercicio2
+{
+    internal class Menu
+    {
+        public void Execute()
+        {
+            int money;
+            int ValorFruit;
+
+
+
+        }
+    }
+}
